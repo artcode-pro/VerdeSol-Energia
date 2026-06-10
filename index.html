@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerdeSol Energia Renovável | O Futuro é Solar</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        darkGreen: '#064e3b',   /* Verde Escuro Premium */
+                        lightGreen: '#22c55e',  /* Verde Claro Vibrante */
+                        brandYellow: '#eab308', /* Amarelo Sol */
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        
+        /* Fundo da Hero com Gradiente Verde Escuro */
+        .hero-bg {
+            background: linear-gradient(to right, rgba(6, 78, 59, 0.95), rgba(6, 78, 59, 0.7)), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+
+        /* Efeito de Vidro (Glassmorphism) para o Header */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Ocultar barra de rolagem no carrossel nativo */
+        .hide-scroll-bar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .hide-scroll-bar::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Botão WhatsApp Pulsante */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50px;
+            padding: 15px 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+            transition: all 0.3s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.05);
+            background-color: #128C7E;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 overflow-x-hidden">
+
+    <header class="glass-header fixed w-full z-50 top-0 transition-all duration-300 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                <i class="fa-solid fa-sun text-brandYellow text-4xl"></i>
+                <div class="leading-tight">
+                    <span class="text-2xl font-black text-darkGreen tracking-tight block">Verde<span class="text-lightGreen">Sol</span></span>
+                    <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Energia Renovável</span>
+                </div>
+            </div>
+            <a href="#simular" class="hidden md:flex bg-darkGreen hover:bg-lightGreen text-white font-bold py-2 px-6 rounded-full transition duration-300 shadow-md">
+                Orçamento Rápido
+            </a>
+        </div>
+    </header>
+
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="w-full md:w-2/3 text-center md:text-left">
+                <div class="inline-block bg-brandYellow/20 border border-brandYellow text-brandYellow font-bold px-4 py-1 rounded-full text-sm mb-6">
+                    <i class="fa-solid fa-bolt mr-2"></i>A sua energia, o seu controle
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Pare de alugar energia. <br>
+                    <span class="text-brandYellow">Gere a sua própria!</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-xl mx-auto md:mx-0 font-light">
+                    Transforme o sol em economia real. Reduza sua conta de luz em até 95% com o sistema solar mais eficiente e seguro da região.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#simular" class="bg-brandYellow hover:bg-yellow-500 text-darkGreen font-black py-4 px-8 rounded-full text-lg transition duration-300 shadow-[0_0_20px_rgba(234,179,8,0.4)] hover:scale-105">
+                        Simular Minha Economia <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-white relative -mt-10 mx-4 md:mx-auto container max-w-5xl rounded-2xl shadow-xl z-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-200">
+            <div class="p-4">
+                <i class="fa-solid fa-solar-panel text-3xl text-lightGreen mb-2"></i>
+                <h3 class="text-4xl font-black text-darkGreen mb-1"><span class="counter" data-target="500">500</span>+</h3>
+                <p class="text-gray-500 font-semibold">Sistemas Instalados</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-piggy-bank text-3xl text-brandYellow mb-2"></i>
+                <h3 class="text-4xl font-black text-darkGreen mb-1">R$ <span class="counter" data-target="2">2</span>M+</h3>
+                <p class="text-gray-500 font-semibold">Economizados pelos Clientes</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-leaf text-3xl text-lightGreen mb-2"></i>
+                <h3 class="text-4xl font-black text-darkGreen mb-1">100%</h3>
+                <p class="text-gray-500 font-semibold">Energia Limpa e Renovável</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-darkGreen">O caminho para sua liberdade energética</h2>
+                <div class="w-24 h-1 bg-brandYellow mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-lightGreen hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-lightGreen/20 text-lightGreen rounded-xl flex items-center justify-center text-3xl font-black mb-6">1</div>
+                    <h3 class="text-xl font-bold mb-3 text-darkGreen">Estudo de Viabilidade</h3>
+                    <p class="text-gray-600">Avaliamos sua conta de luz e o telhado do seu imóvel para dimensionar o projeto perfeito, sem custos.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-brandYellow hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-brandYellow/20 text-brandYellow rounded-xl flex items-center justify-center text-3xl font-black mb-6">2</div>
+                    <h3 class="text-xl font-bold mb-3 text-darkGreen">Aprovação e Instalação</h3>
+                    <p class="text-gray-600">Após sua aprovação, nossa engenharia cuida de toda a burocracia e realiza a instalação em poucos dias.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-darkGreen hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-darkGreen/10 text-darkGreen rounded-xl flex items-center justify-center text-3xl font-black mb-6">3</div>
+                    <h3 class="text-xl font-bold mb-3 text-darkGreen">Economia Imediata</h3>
+                    <p class="text-gray-600">Sistema ligado! Você já acompanha a geração pelo aplicativo e sente a diferença na próxima fatura.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-darkGreen text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-black mb-6">O que dizem nossos clientes</h2>
+                
+                <div class="inline-flex flex-row items-center justify-center gap-4 bg-emerald-950/50 px-6 py-3 rounded-xl border border-white/10 text-left max-w-full">
+                    <span class="text-4xl font-extrabold text-white leading-none">5.0</span>
+                    <div class="text-brandYellow text-lg tracking-tight whitespace-nowrap">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="leading-tight border-l border-white/20 pl-4">
+                        <p class="font-bold text-white text-sm md:text-base">Mais de 50 avaliações</p>
+                        <p class="text-green-200 text-xs">Baseado em avaliações do Google</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex overflow-x-auto hide-scroll-bar snap-x snap-mandatory gap-6 pb-8 pt-4 -mx-6 px-6">
+                
+                <div class="snap-center shrink-0 w-80 md:w-96 bg-white text-gray-800 p-6 rounded-2xl shadow-xl border-t-4 border-brandYellow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">JC</div>
+                            <div>
+                                <h4 class="font-bold text-darkGreen leading-tight">João Carlos</h4>
+                                <p class="text-xs text-gray-500">Há 2 semanas</p>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-6 h-6">
+                    </div>
+                    <div class="text-brandYellow text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"Atendimento excelente! Instalaram os painéis em casa em menos de 3 dias. Minha conta baixou de R$ 850 para R$ 50 (taxa mínima). Recomendo muito o serviço da equipe!"</p>
+                </div>
+
+                <div class="snap-center shrink-0 w-80 md:w-96 bg-white text-gray-800 p-6 rounded-2xl shadow-xl border-t-4 border-brandYellow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-pink-600 text-white rounded-full flex items-center justify-center font-bold text-xl">MF</div>
+                            <div>
+                                <h4 class="font-bold text-darkGreen leading-tight">Maria Fernandes</h4>
+                                <p class="text-xs text-gray-500">Há 1 mês</p>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-6 h-6">
+                    </div>
+                    <div class="text-brandYellow text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"Empresa muito séria. O engenheiro explicou tudo perfeitamente desde o primeiro orçamento. O aplicativo no celular pra ver a geração de energia é muito fácil de usar."</p>
+                </div>
+
+                <div class="snap-center shrink-0 w-80 md:w-96 bg-white text-gray-800 p-6 rounded-2xl shadow-xl border-t-4 border-brandYellow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-orange-500 text-white rounded-full flex items-center justify-center font-bold text-xl">PC</div>
+                            <div>
+                                <h4 class="font-bold text-darkGreen leading-tight">Padaria Central</h4>
+                                <p class="text-xs text-gray-500">Há 2 meses</p>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-6 h-6">
+                    </div>
+                    <div class="text-brandYellow text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"O melhor investimento que fiz para o meu comércio. Os freezers e fornos consumiam muito. O sistema da VerdeSol está rodando perfeito e o suporte deles pelo WhatsApp é 10!"</p>
+                </div>
+
+                <div class="snap-center shrink-0 w-80 md:w-96 bg-white text-gray-800 p-6 rounded-2xl shadow-xl border-t-4 border-brandYellow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold text-xl">AP</div>
+                            <div>
+                                <h4 class="font-bold text-darkGreen leading-tight">Ana Paula Silva</h4>
+                                <p class="text-xs text-gray-500">Há 3 meses</p>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-6 h-6">
+                    </div>
+                    <div class="text-brandYellow text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"Fiz vários orçamentos e a VerdeSol me passou muito mais confiança. Preço justo, usam equipamentos de primeira linha e a equipe de instalação deixou tudo muito limpo."</p>
+                </div>
+
+            </div>
+            
+            <div class="text-center mt-6">
+                <p class="text-sm text-green-200"><i class="fa-solid fa-arrows-left-right mr-2"></i>Deslize para ver mais avaliações</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-black text-darkGreen">Dúvidas Frequentes</h2>
+                <p class="text-gray-500 mt-2">Tudo o que você precisa saber antes de investir.</p>
+            </div>
+            
+            <div class="space-y-4">
+                <details class="group bg-gray-50 p-6 rounded-xl cursor-pointer">
+                    <summary class="font-bold text-darkGreen text-lg flex justify-between items-center">
+                        A energia solar funciona em dias nublados ou chuvosos?
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-lightGreen"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">Sim! Os painéis solares geram energia a partir da claridade (irradiação solar), e não apenas do calor. Mesmo em dias nublados, o seu sistema continuará gerando energia, apenas em menor proporção.</p>
+                </details>
+
+                <details class="group bg-gray-50 p-6 rounded-xl cursor-pointer">
+                    <summary class="font-bold text-darkGreen text-lg flex justify-between items-center">
+                        Em quanto tempo o investimento se paga?
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-lightGreen"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">O tempo médio de retorno do investimento (Payback) no Brasil varia de 3 a 5 anos. Considerando que as placas duram mais de 25 anos, você terá mais de 20 anos de energia praticamente gratuita.</p>
+                </details>
+
+                <details class="group bg-gray-50 p-6 rounded-xl cursor-pointer">
+                    <summary class="font-bold text-darkGreen text-lg flex justify-between items-center">
+                        A manutenção é muito cara?
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-lightGreen"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">Não. A manutenção preventiva resume-se basicamente à limpeza das placas com água e sabão neutro 1 ou 2 vezes ao ano, dependendo da poeira no local. O sistema não possui partes móveis, o que minimiza o desgaste.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-darkGreen text-white py-12 border-t-4 border-brandYellow">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center gap-2 mb-6">
+                <i class="fa-solid fa-sun text-brandYellow text-3xl"></i>
+                <span class="text-3xl font-black tracking-tight">Verde<span class="text-lightGreen">Sol</span></span>
+            </div>
+            <p class="text-gray-300 mb-6 max-w-md mx-auto">Transformando a luz do sol na sua maior fonte de economia. Atendimento especializado em toda a região.</p>
+            <div class="flex justify-center gap-4 mb-8">
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandYellow transition"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandYellow transition"><i class="fa-brands fa-facebook-f text-xl"></i></a>
+            </div>
+            <p class="text-xs text-gray-500 border-t border-gray-700 pt-6">© 2026 VerdeSol Energia Renovável. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/558592844462?text=Olá!%20Adorei%20o%20site%20da%20VerdeSol.%20Gostaria%20de%20solicitar%20uma%20simulação%20gratuita!" target="_blank" class="whatsapp-float" id="simular">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span>Simular Agora</span>
+    </a>
+
+</body>
+</html>
